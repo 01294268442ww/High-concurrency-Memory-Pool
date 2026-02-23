@@ -1,0 +1,17 @@
+﻿  Benchmark.cpp
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(241,1): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(275,1): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  CentralCache.cpp
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(241,1): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(275,1): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  PageCache.cpp
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(241,1): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(275,1): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  UnitTest.cpp
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(241,1): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\Common.h(275,1): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\UnitTest.cpp(90,16): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“std::thread::id”
+C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\High concurrency memory pool\UnitTest.cpp(97,16): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“std::thread::id”
+  正在生成代码...
+  LINK : 没有找到 C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\x64\Debug\High concurrency memory pool.exe 或上一个增量链接没有生成它；正在执行完全链接
+  High concurrency memory pool.vcxproj -> C:\Users\15144\Desktop\high-concurrency-memory-pool\High concurrency memory pool\x64\Debug\High concurrency memory pool.exe
